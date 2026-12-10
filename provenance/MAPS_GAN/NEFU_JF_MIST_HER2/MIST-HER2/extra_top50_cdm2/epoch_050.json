@@ -3,7 +3,7 @@
   "dataset": "MIST-HER2",
   "configuration_id": "extra_top50_cdm2",
   "run_directory": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA50_AMOUNT1_CDM2_1_1_REMOTE57817_EVAL_20261123",
-  "screenshot_row": "MIST-HER2 extra",
+  "screenshot_row": "MIST-HER2 row 6",
   "round": 50,
   "evaluation_status": "COMPLETE",
   "image_count": 1000,
@@ -17,8 +17,13 @@
     "R_p": 0.8520540112861641,
     "R_ave": 0.8509579764887358
   },
-  "screenshot_metrics": null,
-  "configuration_note": "Topk50, BES amount1, 2CDM 1/1, epoch50. HER2 result cell is blank in screenshot; kept as supplemental, not substituted.",
+  "screenshot_metrics": {
+    "SSIM": 0.196,
+    "PSNR": 14.865,
+    "FID": 41.688,
+    "Rave": 0.851
+  },
+  "configuration_note": "Topk50, BES local DAB distribution=1 and total=1, position=0, 2CDM 1/1/1, epoch50.",
   "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA50_AMOUNT1_CDM2_1_1_REMOTE57817_EVAL_20261123\\checkpoints\\maps_v3_mist_her2_top50_sort1_amount1_pos0_cdm2_1_1_40plus10_seed1234\\50_net_G.pth",
   "checkpoint_size_bytes": 31571586,
   "checkpoint_sha256": "950ea87156ef7559cb2f9357397d4320e7827b0a68b07916ffe15d08a82b37a1",
