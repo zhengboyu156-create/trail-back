@@ -21,7 +21,7 @@
     "SSIM": 0.198,
     "PSNR": 14.389,
     "FID": 44.253,
-    "Rave": 0.789
+    "Rave": 0.717
   },
   "configuration_note": "CGA topk75, epoch50.",
   "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP75_REMOTE57817_EVAL_20261121\\checkpoints\\maps_v3_mist_her2_cga_top75_sorted1_amount0p1_position0_40plus10_seed1234\\50_net_G.pth",

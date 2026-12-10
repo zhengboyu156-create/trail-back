@@ -27,7 +27,7 @@
     "SSIM": 0.194,
     "PSNR": 14.58,
     "FID": 41.552,
-    "Rave": 0.853
+    "Rave": 0.852
   },
   "configuration_note": "Original V3 position-off run, epoch50.",
   "checkpoint_local_path": "D:\\xuniranse\\MIST\\HER2-003\\HER2\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\50_net_G.pth",
