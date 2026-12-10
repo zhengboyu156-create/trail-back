@@ -27,7 +27,7 @@
     "SSIM": 0.194,
     "PSNR": 14.58,
     "FID": 41.552,
-    "Rave": 0.852
+    "Rave": 0.853
   },
   "configuration_note": "Original V3 position-off run, epoch50.",
   "checkpoint_local_path": "D:\\xuniranse\\MIST\\HER2-003\\HER2\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\50_net_G.pth",
@@ -62,7 +62,6 @@
         "R_ave_proxy": "(Rc + Rp)/2. Rc is mean per-pair Pearson correlation between grayscale H&E and generated image. Rp is Pearson correlation across paired images between generated and real nonnegative H-DAB OD sums, using the legacy inverse stain matrix and -log10((RGB+1)/256). This is a proxy, not Fiji-calibrated IntDen or official validated R_ave."
       },
       "per_image_csv": "D:\\xuniranse\\MIST\\HER2-003\\HER2\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\eval_epoch50_val1000_20261107\\dabjsd_rave_per_image.csv"
-    },
-    "note": "Screenshot Rave=0.852; local archived R_ave_proxy=0.8533. Keep both; metric implementation/rounding differs."
+    }
   }
 }

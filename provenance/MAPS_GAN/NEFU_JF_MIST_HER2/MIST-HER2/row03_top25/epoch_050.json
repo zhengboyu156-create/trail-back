@@ -38,5 +38,18 @@
   "prediction_dir_local": null,
   "validation_names_sha256": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
   "prediction_ids_match": null,
-  "additional_evidence": {}
+  "additional_evidence": {
+    "fiji_rave_summary_local": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP25_REMOTE57817_EVAL_20261120\\eval_epoch50_val1000_native1024\\metrics\\fiji_rave_summary.json",
+    "fiji_rave_summary_sha256": "f0ddb7741d4bb7d5561c697de40e86cd6affa22c52cbcbfc7ba31d23a4598e8f",
+    "fiji_rave": {
+      "image_count": 1000,
+      "fixed_names_sha256_sorted_stems": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
+      "fiji_executable": "D:\\Fiji\\Fiji\\fiji-windows-x64.exe",
+      "fiji_protocol": "Fiji Color Deconvolution vectors=[H DAB]; select Colour_2; convert to 8-bit; full-image IntDen; no threshold or ROI",
+      "R_c_content_gray_mean": 0.8596808983731868,
+      "R_p_fiji_hdab_intden_pearson_across_1000_pairs": 0.7333033984205297,
+      "R_ave_fiji": 0.7964921483968583,
+      "definition": "R_ave=(mean per-image grayscale H&E-to-generated-IHC Pearson R + Pearson R across paired Fiji H-DAB IntDen values)/2"
+    }
+  }
 }

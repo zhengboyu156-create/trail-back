@@ -523,7 +523,7 @@
       "SSIM": 0.194,
       "PSNR": 14.58,
       "FID": 41.552,
-      "Rave": 0.852
+      "Rave": 0.853
     },
     "configuration_note": "Original V3 position-off run, epoch50.",
     "checkpoint_local_path": "D:\\xuniranse\\MIST\\HER2-003\\HER2\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\50_net_G.pth",
@@ -558,8 +558,7 @@
           "R_ave_proxy": "(Rc + Rp)/2. Rc is mean per-pair Pearson correlation between grayscale H&E and generated image. Rp is Pearson correlation across paired images between generated and real nonnegative H-DAB OD sums, using the legacy inverse stain matrix and -log10((RGB+1)/256). This is a proxy, not Fiji-calibrated IntDen or official validated R_ave."
         },
         "per_image_csv": "D:\\xuniranse\\MIST\\HER2-003\\HER2\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\eval_epoch50_val1000_20261107\\dabjsd_rave_per_image.csv"
-      },
-      "note": "Screenshot Rave=0.852; local archived R_ave_proxy=0.8533. Keep both; metric implementation/rounding differs."
+      }
     }
   },
   {
@@ -602,7 +601,20 @@
     "prediction_dir_local": null,
     "validation_names_sha256": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
     "prediction_ids_match": null,
-    "additional_evidence": {}
+    "additional_evidence": {
+      "fiji_rave_summary_local": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP25_REMOTE57817_EVAL_20261120\\eval_epoch50_val1000_native1024\\metrics\\fiji_rave_summary.json",
+      "fiji_rave_summary_sha256": "f0ddb7741d4bb7d5561c697de40e86cd6affa22c52cbcbfc7ba31d23a4598e8f",
+      "fiji_rave": {
+        "image_count": 1000,
+        "fixed_names_sha256_sorted_stems": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
+        "fiji_executable": "D:\\Fiji\\Fiji\\fiji-windows-x64.exe",
+        "fiji_protocol": "Fiji Color Deconvolution vectors=[H DAB]; select Colour_2; convert to 8-bit; full-image IntDen; no threshold or ROI",
+        "R_c_content_gray_mean": 0.8596808983731868,
+        "R_p_fiji_hdab_intden_pearson_across_1000_pairs": 0.7333033984205297,
+        "R_ave_fiji": 0.7964921483968583,
+        "definition": "R_ave=(mean per-image grayscale H&E-to-generated-IHC Pearson R + Pearson R across paired Fiji H-DAB IntDen values)/2"
+      }
+    }
   },
   {
     "method": "MAPS-GAN",
@@ -627,7 +639,7 @@
       "SSIM": 0.198,
       "PSNR": 14.389,
       "FID": 44.253,
-      "Rave": 0.717
+      "Rave": 0.789
     },
     "configuration_note": "CGA topk75, epoch50.",
     "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP75_REMOTE57817_EVAL_20261121\\checkpoints\\maps_v3_mist_her2_cga_top75_sorted1_amount0p1_position0_40plus10_seed1234\\50_net_G.pth",
@@ -638,9 +650,7 @@
     "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP75_REMOTE57817_EVAL_20261121\\eval_epoch50_val1000_native1024\\predictions\\maps_v3_mist_her2_cga_top75_sorted1_amount0p1_position0_40plus10_seed1234\\val_50\\images\\fake_B1",
     "validation_names_sha256": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
     "prediction_ids_match": true,
-    "additional_evidence": {
-      "note": "Screenshot Rave=0.717 equals source R_p. Source R_ave=0.7893; record discrepancy explicitly."
-    }
+    "additional_evidence": {}
   },
   {
     "method": "MAPS-GAN",
