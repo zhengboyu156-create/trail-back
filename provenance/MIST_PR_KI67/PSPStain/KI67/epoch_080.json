@@ -1,0 +1,10 @@
+{
+  "method": "PSPStain",
+  "dataset": "KI67",
+  "checkpoint": "80_net_G.pth",
+  "epoch": "80",
+  "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\KI67\\KI67_train\\80_net_G.pth",
+  "size_bytes": 31574529,
+  "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc",
+  "included_in_repository": false
+}

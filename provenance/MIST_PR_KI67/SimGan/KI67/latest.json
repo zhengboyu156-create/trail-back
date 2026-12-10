@@ -1,0 +1,10 @@
+{
+  "method": "SimGan",
+  "dataset": "KI67",
+  "checkpoint": "latest_net_G.pth",
+  "epoch": "latest (round not encoded in filename)",
+  "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\KI67\\KI67_train\\latest_net_G.pth",
+  "size_bytes": 31404996,
+  "sha256": "4b8a8a7ad5d648215278d9bcfec202bd743ebf99051eeba1810e3aeed701f305",
+  "included_in_repository": false
+}

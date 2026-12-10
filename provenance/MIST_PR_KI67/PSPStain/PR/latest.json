@@ -1,0 +1,10 @@
+{
+  "method": "PSPStain",
+  "dataset": "PR",
+  "checkpoint": "latest_net_G.pth",
+  "epoch": "latest (round not encoded in filename)",
+  "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\PR\\PR_train\\latest_net_G.pth",
+  "size_bytes": 31574529,
+  "sha256": "20c7f84fadda3d2ca6d85aed76b1f93e9b847452143595a7c8826d8ec3d6b76d",
+  "included_in_repository": false
+}

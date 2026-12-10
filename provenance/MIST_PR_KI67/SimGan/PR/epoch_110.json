@@ -1,0 +1,10 @@
+{
+  "method": "SimGan",
+  "dataset": "PR",
+  "checkpoint": "110_net_G.pth",
+  "epoch": "110",
+  "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\PR\\PR_train\\110_net_G.pth",
+  "size_bytes": 31404991,
+  "sha256": "09022a18c4e2e1536dafab0ace0bd013b2dc0cd6de18c6d6aa8bdb786f278d22",
+  "included_in_repository": false
+}

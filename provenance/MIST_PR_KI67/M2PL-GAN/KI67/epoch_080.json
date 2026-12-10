@@ -1,0 +1,10 @@
+{
+  "method": "M2PL-GAN",
+  "dataset": "KI67",
+  "checkpoint": "80_net_G.pth",
+  "epoch": "80",
+  "local_path": "D:\\xuniranse\\M2PL_candidate_local_test_20261117\\checkpoints\\KI67\\80_net_G.pth",
+  "size_bytes": 31574529,
+  "sha256": "c99fe1bf52c228d3738cb2e8e2db0e828f1f2a4235a89635466a167f270930f1",
+  "included_in_repository": false
+}

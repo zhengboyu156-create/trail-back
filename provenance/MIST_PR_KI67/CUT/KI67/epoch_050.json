@@ -1,0 +1,10 @@
+{
+  "method": "CUT",
+  "dataset": "KI67",
+  "checkpoint": "50_net_G.pth",
+  "epoch": "50",
+  "local_path": "D:\\xuniranse\\mist 其他\\CUT\\KI67\\KI67_train\\50_net_G.pth",
+  "size_bytes": 45570633,
+  "sha256": "2c5d9671262d5caf80432e8b9fdb887dd3406b5d672834ca0a17a90f7ea8ae74",
+  "included_in_repository": false
+}

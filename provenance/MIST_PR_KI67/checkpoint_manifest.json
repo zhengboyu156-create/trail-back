@@ -1,0 +1,442 @@
+[
+  {
+    "method": "ASP",
+    "dataset": "KI67",
+    "checkpoint": "40_net_G.pth",
+    "epoch": "40",
+    "local_path": "D:\\xuniranse\\mist 其他\\ASP\\KI67\\KI67_train\\40_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c",
+    "included_in_repository": false
+  },
+  {
+    "method": "ASP",
+    "dataset": "KI67",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\ASP\\KI67\\KI67_train\\latest_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c",
+    "included_in_repository": false
+  },
+  {
+    "method": "ASP",
+    "dataset": "PR",
+    "checkpoint": "40_net_G.pth",
+    "epoch": "40",
+    "local_path": "D:\\xuniranse\\mist 其他\\ASP\\PR\\PR_train\\40_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "d3f53ee3ba013ad24649d230629aa8cffe69c88f3415f3326020ab51f1f1286e",
+    "included_in_repository": false
+  },
+  {
+    "method": "ASP",
+    "dataset": "PR",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\ASP\\PR\\PR_train\\latest_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "d3f53ee3ba013ad24649d230629aa8cffe69c88f3415f3326020ab51f1f1286e",
+    "included_in_repository": false
+  },
+  {
+    "method": "CUT",
+    "dataset": "KI67",
+    "checkpoint": "50_net_G.pth",
+    "epoch": "50",
+    "local_path": "D:\\xuniranse\\mist 其他\\CUT\\KI67\\KI67_train\\50_net_G.pth",
+    "size_bytes": 45570633,
+    "sha256": "2c5d9671262d5caf80432e8b9fdb887dd3406b5d672834ca0a17a90f7ea8ae74",
+    "included_in_repository": false
+  },
+  {
+    "method": "CUT",
+    "dataset": "KI67",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\CUT\\KI67\\KI67_train\\latest_net_G.pth",
+    "size_bytes": 45570633,
+    "sha256": "2c5d9671262d5caf80432e8b9fdb887dd3406b5d672834ca0a17a90f7ea8ae74",
+    "included_in_repository": false
+  },
+  {
+    "method": "CUT",
+    "dataset": "PR",
+    "checkpoint": "50_net_G.pth",
+    "epoch": "50",
+    "local_path": "D:\\xuniranse\\mist 其他\\CUT\\PR\\PR_train\\50_net_G.pth",
+    "size_bytes": 45570633,
+    "sha256": "1fcf6c15c594d2080c41d47366f6b9bf601e978592de812597ee724291493b7d",
+    "included_in_repository": false
+  },
+  {
+    "method": "CUT",
+    "dataset": "PR",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\CUT\\PR\\PR_train\\latest_net_G.pth",
+    "size_bytes": 45570633,
+    "sha256": "1fcf6c15c594d2080c41d47366f6b9bf601e978592de812597ee724291493b7d",
+    "included_in_repository": false
+  },
+  {
+    "method": "CycleGAN",
+    "dataset": "KI67",
+    "checkpoint": "latest_net_G_A.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\KI67\\KI67_train\\latest_net_G_A.pth",
+    "size_bytes": 45531635,
+    "sha256": "3f695ae223ffd34197530fb7f263dca7f286d8d30d678bc9ced716de259f28ac",
+    "included_in_repository": false
+  },
+  {
+    "method": "CycleGAN",
+    "dataset": "KI67",
+    "checkpoint": "latest_net_G_B.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\KI67\\KI67_train\\latest_net_G_B.pth",
+    "size_bytes": 45531635,
+    "sha256": "967735f9fa130deaf17c3d3d7b56b42b7924c5847d950fdbdf4943e8467b29e0",
+    "included_in_repository": false
+  },
+  {
+    "method": "CycleGAN",
+    "dataset": "PR",
+    "checkpoint": "latest_net_G_A.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\PR\\PR_train\\latest_net_G_A.pth",
+    "size_bytes": 45531635,
+    "sha256": "39086ca8ae7f615c6e11d3bccb21883022dd82ca313872131b6ad3455100d2a1",
+    "included_in_repository": false
+  },
+  {
+    "method": "CycleGAN",
+    "dataset": "PR",
+    "checkpoint": "latest_net_G_B.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\PR\\PR_train\\latest_net_G_B.pth",
+    "size_bytes": 45531635,
+    "sha256": "781a06f8f35be96dcec2dfd3ce37c427aaaa49fe1d4d3eb5f7c0e2d93d0b9e09",
+    "included_in_repository": false
+  },
+  {
+    "method": "M2PL-GAN",
+    "dataset": "KI67",
+    "checkpoint": "80_net_G.pth",
+    "epoch": "80",
+    "local_path": "D:\\xuniranse\\M2PL_candidate_local_test_20261117\\checkpoints\\KI67\\80_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "c99fe1bf52c228d3738cb2e8e2db0e828f1f2a4235a89635466a167f270930f1",
+    "included_in_repository": false
+  },
+  {
+    "method": "M2PL-GAN",
+    "dataset": "PR",
+    "checkpoint": "110_net_G.pth",
+    "epoch": "110",
+    "local_path": "D:\\xuniranse\\M2PL_candidate_local_test_20261117\\checkpoints\\PR\\110_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "f3c30d62076a82f3a6ce7bd0d696e874cf68ffc90e5446fd262ec5095f93ad91",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "5_net_G.pth",
+    "epoch": "5",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\5_net_G.pth",
+    "size_bytes": 31571455,
+    "sha256": "8fe2a92938f82d5d5133bb1db0a4a8df102034831513f2a439d5679f40813251",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "10_net_G.pth",
+    "epoch": "10",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\10_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "477e552c3cfe3f2082efffdfa28e40a12954285282843309f87bcd04e9f4d058",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "15_net_G.pth",
+    "epoch": "15",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\15_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "2b80bf5357dd7258ccb6632cd81bd729a5abd63859e7d1136e7ba9d921f01f39",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "20_net_G.pth",
+    "epoch": "20",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\20_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "169970238247a5dc788c6ec28d82e198d5a2c95147c7abc36f212c7969e288bb",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "25_net_G.pth",
+    "epoch": "25",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\25_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "aea7b9479d03c7348aac4a515dec3d2c74555c213866c3f421d0e9c2f15643e9",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "30_net_G.pth",
+    "epoch": "30",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\30_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "f6d47226e27ed97a2aee96393cac730d6c9f9b46b557d7a32bf9fba0887169a4",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "35_net_G.pth",
+    "epoch": "35",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\35_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "ffce80c0aa2939824aab3d3d48c64a41b57e2d57555e506a8f026ed5533b1da7",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "40_net_G.pth",
+    "epoch": "40",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\40_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "df51e334a8100b6c1c8293d7f9905f02d45e097cf3cf1e6a2be9ce62ede9b435",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "45_net_G.pth",
+    "epoch": "45",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\45_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "a63571ab17aacc1d9c1735477c35943b678babfd2c1ace9de996f6e9460cbebd",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "50_net_G.pth",
+    "epoch": "50",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\50_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "423d71568af6a0bc091bf0eba02dbe878fbd3c43e8fa52dca69116b626f03b2a",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "KI67",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\latest_net_G.pth",
+    "size_bytes": 31572377,
+    "sha256": "23c894127d4a66b1fb6bdae0a2b14180d84baba23b2902c6e798fe3cb0cae294",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "5_net_G.pth",
+    "epoch": "5",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\5_net_G.pth",
+    "size_bytes": 31571455,
+    "sha256": "ed590bca50ce50b912fe517b430f81877c89462b1036287b5d978a427c96e756",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "10_net_G.pth",
+    "epoch": "10",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\10_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "7b4c37000c94afbafa0888534104ec0388ab55701c8ac0d5f5af337a6415ae1d",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "15_net_G.pth",
+    "epoch": "15",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\15_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "f4a18e8504072b51da7659d3d09e32a5526d607c6136ec0862535dd71a4f7438",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "20_net_G.pth",
+    "epoch": "20",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\20_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "40a93f3865d8d509272221da0525672112c376d729921fb83444e3514efb3e97",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "25_net_G.pth",
+    "epoch": "25",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\25_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "a949a4636e101380b37114818ce7b1d55941af0ed23a51e3153f9e9adeda4bb8",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "30_net_G.pth",
+    "epoch": "30",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\30_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "e8dee8b4025c41545029c7fe6e844fa36f7950d6ce28f58f31485d5a9a65bcd5",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "35_net_G.pth",
+    "epoch": "35",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\35_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "1dd219883abf07c4a7f0271f30347011214fad75d22cb3846e68d46ad58277fb",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "40_net_G.pth",
+    "epoch": "40",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\40_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "41bcfe5264283f7cdd8fed1912b3834296deedfb34338e4a80b8166967357c15",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "45_net_G.pth",
+    "epoch": "45",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\45_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "1ea7b4dc71ef8d3b4f802e2a4ce8241c54c74fad6e263a5ece7b937dc69d3733",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "50_net_G.pth",
+    "epoch": "50",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\50_net_G.pth",
+    "size_bytes": 31572049,
+    "sha256": "81899f78b0a4c0e9f9ca3f7e1ec469fc80fddb0efd282124927e12786bfce82b",
+    "included_in_repository": false
+  },
+  {
+    "method": "MAPS-GAN",
+    "dataset": "PR",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\latest_net_G.pth",
+    "size_bytes": 31572377,
+    "sha256": "5fb388b0beb24f6c8a57aaa04aee5cd8a4cff49bd9e73fab34b8de2c4e2e502b",
+    "included_in_repository": false
+  },
+  {
+    "method": "PSPStain",
+    "dataset": "KI67",
+    "checkpoint": "80_net_G.pth",
+    "epoch": "80",
+    "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\KI67\\KI67_train\\80_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc",
+    "included_in_repository": false
+  },
+  {
+    "method": "PSPStain",
+    "dataset": "KI67",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\KI67\\KI67_train\\latest_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc",
+    "included_in_repository": false
+  },
+  {
+    "method": "PSPStain",
+    "dataset": "PR",
+    "checkpoint": "80_net_G.pth",
+    "epoch": "80",
+    "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\PR\\PR_train\\80_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "20c7f84fadda3d2ca6d85aed76b1f93e9b847452143595a7c8826d8ec3d6b76d",
+    "included_in_repository": false
+  },
+  {
+    "method": "PSPStain",
+    "dataset": "PR",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\PR\\PR_train\\latest_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "20c7f84fadda3d2ca6d85aed76b1f93e9b847452143595a7c8826d8ec3d6b76d",
+    "included_in_repository": false
+  },
+  {
+    "method": "SimGan",
+    "dataset": "KI67",
+    "checkpoint": "110_net_G.pth",
+    "epoch": "110",
+    "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\KI67\\KI67_train\\110_net_G.pth",
+    "size_bytes": 31404989,
+    "sha256": "c42520506a1321b7417de606faab581d1a0fea8e5fc05609d0490162e5a81f1e",
+    "included_in_repository": false
+  },
+  {
+    "method": "SimGan",
+    "dataset": "KI67",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\KI67\\KI67_train\\latest_net_G.pth",
+    "size_bytes": 31404996,
+    "sha256": "4b8a8a7ad5d648215278d9bcfec202bd743ebf99051eeba1810e3aeed701f305",
+    "included_in_repository": false
+  },
+  {
+    "method": "SimGan",
+    "dataset": "PR",
+    "checkpoint": "110_net_G.pth",
+    "epoch": "110",
+    "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\PR\\PR_train\\110_net_G.pth",
+    "size_bytes": 31404991,
+    "sha256": "09022a18c4e2e1536dafab0ace0bd013b2dc0cd6de18c6d6aa8bdb786f278d22",
+    "included_in_repository": false
+  },
+  {
+    "method": "SimGan",
+    "dataset": "PR",
+    "checkpoint": "latest_net_G.pth",
+    "epoch": "latest (round not encoded in filename)",
+    "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\PR\\PR_train\\latest_net_G.pth",
+    "size_bytes": 31404986,
+    "sha256": "ac5e118172323446c90b21a6290e9643f6308cc2568a8e4ddb3980d3724c3218",
+    "included_in_repository": false
+  }
+]

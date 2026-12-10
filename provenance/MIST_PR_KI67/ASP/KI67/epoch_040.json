@@ -1,0 +1,10 @@
+{
+  "method": "ASP",
+  "dataset": "KI67",
+  "checkpoint": "40_net_G.pth",
+  "epoch": "40",
+  "local_path": "D:\\xuniranse\\mist 其他\\ASP\\KI67\\KI67_train\\40_net_G.pth",
+  "size_bytes": 31574529,
+  "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c",
+  "included_in_repository": false
+}

@@ -1,0 +1,10 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "PR",
+  "checkpoint": "45_net_G.pth",
+  "epoch": "45",
+  "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261126\\checkpoints\\maps_v3_mist_pr_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261126\\45_net_G.pth",
+  "size_bytes": 31572049,
+  "sha256": "1ea7b4dc71ef8d3b4f802e2a4ce8241c54c74fad6e263a5ece7b937dc69d3733",
+  "included_in_repository": false
+}

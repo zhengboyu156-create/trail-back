@@ -1,0 +1,10 @@
+{
+  "method": "ASP",
+  "dataset": "PR",
+  "checkpoint": "40_net_G.pth",
+  "epoch": "40",
+  "local_path": "D:\\xuniranse\\mist 其他\\ASP\\PR\\PR_train\\40_net_G.pth",
+  "size_bytes": 31574529,
+  "sha256": "d3f53ee3ba013ad24649d230629aa8cffe69c88f3415f3326020ab51f1f1286e",
+  "included_in_repository": false
+}

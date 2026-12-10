@@ -1,0 +1,10 @@
+{
+  "method": "M2PL-GAN",
+  "dataset": "PR",
+  "checkpoint": "110_net_G.pth",
+  "epoch": "110",
+  "local_path": "D:\\xuniranse\\M2PL_candidate_local_test_20261117\\checkpoints\\PR\\110_net_G.pth",
+  "size_bytes": 31574529,
+  "sha256": "f3c30d62076a82f3a6ce7bd0d696e874cf68ffc90e5446fd262ec5095f93ad91",
+  "included_in_repository": false
+}

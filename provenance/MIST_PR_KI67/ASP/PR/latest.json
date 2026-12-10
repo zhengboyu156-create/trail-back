@@ -1,0 +1,10 @@
+{
+  "method": "ASP",
+  "dataset": "PR",
+  "checkpoint": "latest_net_G.pth",
+  "epoch": "latest (round not encoded in filename)",
+  "local_path": "D:\\xuniranse\\mist 其他\\ASP\\PR\\PR_train\\latest_net_G.pth",
+  "size_bytes": 31574529,
+  "sha256": "d3f53ee3ba013ad24649d230629aa8cffe69c88f3415f3326020ab51f1f1286e",
+  "included_in_repository": false
+}

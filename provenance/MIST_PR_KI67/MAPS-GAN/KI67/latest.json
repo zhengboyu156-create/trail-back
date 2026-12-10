@@ -1,0 +1,10 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "KI67",
+  "checkpoint": "latest_net_G.pth",
+  "epoch": "latest (round not encoded in filename)",
+  "local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\latest_net_G.pth",
+  "size_bytes": 31572377,
+  "sha256": "23c894127d4a66b1fb6bdae0a2b14180d84baba23b2902c6e798fe3cb0cae294",
+  "included_in_repository": false
+}

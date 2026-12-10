@@ -1,0 +1,10 @@
+{
+  "method": "CUT",
+  "dataset": "PR",
+  "checkpoint": "50_net_G.pth",
+  "epoch": "50",
+  "local_path": "D:\\xuniranse\\mist 其他\\CUT\\PR\\PR_train\\50_net_G.pth",
+  "size_bytes": 45570633,
+  "sha256": "1fcf6c15c594d2080c41d47366f6b9bf601e978592de812597ee724291493b7d",
+  "included_in_repository": false
+}

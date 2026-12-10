@@ -1,0 +1,10 @@
+{
+  "method": "CycleGAN",
+  "dataset": "KI67",
+  "checkpoint": "latest_net_G_B.pth",
+  "epoch": "latest (round not encoded in filename)",
+  "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\KI67\\KI67_train\\latest_net_G_B.pth",
+  "size_bytes": 45531635,
+  "sha256": "967735f9fa130deaf17c3d3d7b56b42b7924c5847d950fdbdf4943e8467b29e0",
+  "included_in_repository": false
+}

@@ -1,0 +1,10 @@
+{
+  "method": "CycleGAN",
+  "dataset": "PR",
+  "checkpoint": "latest_net_G_B.pth",
+  "epoch": "latest (round not encoded in filename)",
+  "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\PR\\PR_train\\latest_net_G_B.pth",
+  "size_bytes": 45531635,
+  "sha256": "781a06f8f35be96dcec2dfd3ce37c427aaaa49fe1d4d3eb5f7c0e2d93d0b9e09",
+  "included_in_repository": false
+}
