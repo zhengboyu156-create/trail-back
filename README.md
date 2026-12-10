@@ -7,3 +7,7 @@
 按方法、数据集和检查点轮次整理本地权重溯源。记录包含本地绝对位置、文件大小和 SHA-256；检查点文件本身不上传。
 
 [打开 MIST PR / Ki67 溯源索引](provenance/MIST_PR_KI67/README.md)
+
+## MIST-ER results and provenance
+
+[Open MIST-ER records](provenance/MIST_ER/README.md)

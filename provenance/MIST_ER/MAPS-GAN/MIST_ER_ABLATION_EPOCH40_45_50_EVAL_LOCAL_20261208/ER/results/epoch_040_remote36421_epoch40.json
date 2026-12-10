@@ -1,0 +1,40 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "ER",
+  "experiment": "MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208",
+  "evaluation_artifact": "remote36421_epoch40/metrics_mist_er_val1000_epoch40.json",
+  "epoch": 40,
+  "status": "COMPLETE",
+  "evaluation_kind": "formal",
+  "split": "TrainValAB/valA+valB validation split",
+  "image_count": 1000,
+  "metrics": {
+    "PSNR": 14.313471161407232,
+    "SSIM": 0.2342661031528282,
+    "R_c_gray_Pearson": 0.8233598564602507,
+    "FID": 72.11443861887767,
+    "R_c": 0.8233598564602507,
+    "R_p": 0.7911291025279282,
+    "R_ave": 0.8072444794940894
+  },
+  "fiji": {
+    "executable": "D:\\Fiji\\Fiji\\fiji-windows-x64.exe",
+    "macro": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote36421_epoch40\\fiji_ascii\\batch_fiji.ijm",
+    "method": "Colour Deconvolution H-DAB Colour_2, 8-bit, whole-image IntDen, no threshold/ROI",
+    "real_csv": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote36421_epoch40\\fiji_ascii\\real_valB\\intden.csv",
+    "generated_csv": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote36421_epoch40\\fiji_ascii\\generated_valB\\intden.csv",
+    "real_rows": 1000,
+    "generated_rows": 1000,
+    "real_exit_code": 0,
+    "generated_exit_code": 1
+  },
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote36421\\maps_v3_mist_er_nocga_uniform_bes1_1_0p5_cdm0_inner0p5_0p25_0p25_40plus10_seed1234_remote36421_formal_retry1_20261206\\40_net_G.pth",
+  "checkpoint_sha256": "e832160bb76568e368745f4dbd2597daca4bdf9b119a3fa1d7dbcc692b5c087b",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote36421_epoch40\\metrics_mist_er_val1000_epoch40.json",
+  "metrics_source_sha256": "0870675f8d7a81ab70b8bd47d9902d5567299e575ca460e67cf5b7cf510c9984",
+  "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote36421_epoch40\\predictions\\maps_v3_mist_er_nocga_uniform_bes1_1_0p5_cdm0_inner0p5_0p25_0p25_40plus10_seed1234_remote36421_formal_retry1_20261206\\val_40\\images\\fake_B1",
+  "validation_names_sha256": "dbc06dba88f3fec72260e3565482cb8aebd63c24cdf6fa1acea31c7a4f27b00d",
+  "prediction_ids_match": true,
+  "recorded_epoch_field": 40,
+  "epoch_source_note": "Epoch taken from hash-verified checkpoint filename; original JSON epoch field retained for discrepancy auditing."
+}

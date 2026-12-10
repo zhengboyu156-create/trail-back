@@ -1,0 +1,68 @@
+{
+  "method": "CycleGAN",
+  "dataset": "ER",
+  "run_name": "latest",
+  "round_label": "latest",
+  "verified_epoch_aliases": [
+    {
+      "checkpoint": "latest_net_G_A.pth",
+      "epoch": "latest",
+      "sha256": "3b9e3c23e727072aa332c1204d24e41dab1f1b37567dfcfd3880c8947c56413f"
+    },
+    {
+      "checkpoint": "latest_net_G_B.pth",
+      "epoch": "latest",
+      "sha256": "a37894222992cd400d03ad688452d29a53b8287d6a8e36207fb9ae5af137460f"
+    }
+  ],
+  "inference_status": "COMPLETE",
+  "metrics_status": "COMPLETE",
+  "metrics": {
+    "SSIM": 0.18546654890204478,
+    "PSNR": 12.383414506143396,
+    "FID": 76.96583238326696,
+    "R_c": 0.9025320446296301,
+    "R_p": 0.42407344998760726,
+    "R_ave": 0.6633027473086187
+  },
+  "image_count": 1000,
+  "inference_argv": null,
+  "inference_status_record": {
+    "method": "CycleGAN",
+    "marker": "ER",
+    "run": "ER_train",
+    "status": "COMPLETE",
+    "returncode": 0,
+    "prediction_count": 1000,
+    "all_stems_match": true,
+    "prediction_dir": "D:\\xuniranse\\mist 其他\\results\\CycleGAN\\ER\\latest\\predictions\\ER_train\\test_latest\\images",
+    "source_commit": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+    "checkpoint_files": [
+      "latest_net_G_A.pth",
+      "latest_net_G_B.pth"
+    ],
+    "note": "CycleGAN evaluation-only device patch applied; exact diff stored alongside pinned source."
+  },
+  "queue_status_record": null,
+  "prediction_dir_local": "D:\\xuniranse\\mist 其他\\results\\CycleGAN\\ER\\latest\\predictions\\ER_train\\test_latest\\images",
+  "checkpoints": [
+    {
+      "checkpoint": "latest_net_G_A.pth",
+      "selected_for_inference": true,
+      "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\ER\\ER_train\\latest_net_G_A.pth",
+      "size_bytes": 45531635,
+      "sha256": "3b9e3c23e727072aa332c1204d24e41dab1f1b37567dfcfd3880c8947c56413f"
+    },
+    {
+      "checkpoint": "latest_net_G_B.pth",
+      "selected_for_inference": false,
+      "local_path": "D:\\xuniranse\\mist 其他\\CycleGAN\\ER\\ER_train\\latest_net_G_B.pth",
+      "size_bytes": 45531635,
+      "sha256": "a37894222992cd400d03ad688452d29a53b8287d6a8e36207fb9ae5af137460f"
+    }
+  ],
+  "inference_status_local": "D:\\xuniranse\\mist 其他\\results\\CycleGAN\\ER\\latest\\inference_status.json",
+  "inference_status_sha256": "c8cd4d2e253d71eb2f6ebe14f3a02b048df6aefb4457657c09228a5c19267253",
+  "metrics_status_local": "D:\\xuniranse\\mist 其他\\results\\CycleGAN\\ER\\latest\\metrics_status.json",
+  "metrics_status_sha256": "b317753d3e02df90086bd2ab14a9fed2ce4df7ab56e7abee1b6777a6da89d483"
+}

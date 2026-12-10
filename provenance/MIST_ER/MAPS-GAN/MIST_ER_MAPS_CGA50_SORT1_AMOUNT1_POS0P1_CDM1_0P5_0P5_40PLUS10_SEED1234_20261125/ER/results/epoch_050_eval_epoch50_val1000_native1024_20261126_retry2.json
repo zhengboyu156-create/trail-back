@@ -1,0 +1,40 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "ER",
+  "experiment": "MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125",
+  "evaluation_artifact": "eval_epoch50_val1000_native1024_20261126_retry2/metrics_mist_er_val1000_epoch50.json",
+  "epoch": 50,
+  "status": "COMPLETE",
+  "evaluation_kind": "formal",
+  "split": "TrainValAB/valA+valB validation split",
+  "image_count": 1000,
+  "metrics": {
+    "PSNR": 14.887158554899203,
+    "SSIM": 0.2333800259063209,
+    "R_c_gray_Pearson": 0.8472598265234454,
+    "FID": 38.27083977362969,
+    "R_c": 0.8472598265234454,
+    "R_p": 0.8728861718412473,
+    "R_ave": 0.8600729991823464
+  },
+  "fiji": {
+    "executable": "D:\\Fiji\\Fiji\\fiji-windows-x64.exe",
+    "macro": "D:\\xuniranse\\MAPS-V3\\MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125\\eval_epoch50_val1000_native1024_20261126_retry2\\fiji_ascii\\batch_fiji.ijm",
+    "method": "Colour Deconvolution H-DAB Colour_2, 8-bit, whole-image IntDen, no threshold/ROI",
+    "real_csv": "D:\\xuniranse\\MAPS-V3\\MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125\\eval_epoch50_val1000_native1024_20261126_retry2\\fiji_ascii\\real_valB\\intden.csv",
+    "generated_csv": "D:\\xuniranse\\MAPS-V3\\MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125\\eval_epoch50_val1000_native1024_20261126_retry2\\fiji_ascii\\generated_valB\\intden.csv",
+    "real_rows": 1000,
+    "generated_rows": 1000,
+    "real_exit_code": 0,
+    "generated_exit_code": 1
+  },
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125\\checkpoints\\maps_v3_mist_er_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261125\\50_net_G.pth",
+  "checkpoint_sha256": "f61e3d57db774687ebf3e16254e642815567c0a55976586ef759efd9c15ec03a",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125\\eval_epoch50_val1000_native1024_20261126_retry2\\metrics_mist_er_val1000_epoch50.json",
+  "metrics_source_sha256": "0378a73ab3caf6e28ce5bef8928064a26b6f4476883c9e36d59b4611ee615c97",
+  "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125\\eval_epoch50_val1000_native1024_20261126\\predictions\\maps_v3_mist_er_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261125\\val_50\\images\\fake_B1",
+  "validation_names_sha256": "dbc06dba88f3fec72260e3565482cb8aebd63c24cdf6fa1acea31c7a4f27b00d",
+  "prediction_ids_match": true,
+  "recorded_epoch_field": 50,
+  "epoch_source_note": "Epoch taken from hash-verified checkpoint filename; original JSON epoch field retained for discrepancy auditing."
+}

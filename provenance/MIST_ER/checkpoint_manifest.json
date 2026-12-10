@@ -1,0 +1,12 @@
+[
+  {
+    "method": "M2PL-GAN",
+    "dataset": "ER",
+    "round_label": "80",
+    "checkpoint": "80_net_G.pth",
+    "local_path": "D:\\xuniranse\\M2PL_candidate_local_test_20261117\\checkpoints\\ER\\80_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "cac15fe268c0dc051bcf34a87899a97ee2af8bf94d96c66bbdcaff8fe55a006a",
+    "result_status": "No numeric M2PL result is shown in the screenshot."
+  }
+]
