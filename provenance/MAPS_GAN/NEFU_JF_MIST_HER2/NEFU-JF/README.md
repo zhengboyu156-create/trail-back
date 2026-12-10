@@ -1,0 +1,17 @@
+# NEFU-JF — result/checkpoint provenance
+
+- [row01_top50_baseline epoch_050](row01_top50_baseline/epoch_050.json)
+- [row02_top50_cga_bes_cdm1 epoch_045](row02_top50_cga_bes_cdm1/epoch_045.json)
+- [row02_top50_cga_bes_cdm1 epoch_050](row02_top50_cga_bes_cdm1/epoch_050.json)
+- [row03_top25 epoch_040](row03_top25/epoch_040.json)
+- [row03_top25 epoch_045](row03_top25/epoch_045.json)
+- [row03_top25 epoch_050](row03_top25/epoch_050.json)
+- [row04_top75 epoch_035](row04_top75/epoch_035.json)
+- [row04_top75 epoch_040](row04_top75/epoch_040.json)
+- [row04_top75 epoch_045](row04_top75/epoch_045.json)
+- [row04_top75 epoch_050](row04_top75/epoch_050.json)
+- [row05_cga_bes_off epoch_031](row05_cga_bes_off/epoch_031.json)
+- [row05_cga_bes_off epoch_050](row05_cga_bes_off/epoch_050.json)
+- [row06_top50_cdm2 epoch_040](row06_top50_cdm2/epoch_040.json)
+- [row06_top50_cdm2 epoch_045](row06_top50_cdm2/epoch_045.json)
+- [row06_top50_cdm2 epoch_050](row06_top50_cdm2/epoch_050.json)

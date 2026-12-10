@@ -1,0 +1,36 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "NEFU-JF",
+  "configuration_id": "row03_top25",
+  "run_directory": "NEFU_JF_MAPS_CGA_TOP25_SORT1_AMOUNT0P1_POS0_40PLUS10_SEED1234_20261118",
+  "screenshot_row": "NEFU-JF row 3",
+  "round": 50,
+  "evaluation_status": "COMPLETE",
+  "image_count": 441,
+  "split": "TrainValAB/valA+valB validation split",
+  "metrics": {
+    "PSNR": 14.268373728542388,
+    "SSIM": 0.4290847862431682,
+    "R_c_gray_Pearson": 0.8047812989829787,
+    "FID": 110.24561926446776,
+    "R_c": 0.8047812989829787,
+    "R_p": 0.10833044523254592,
+    "R_ave": 0.4565558721077623
+  },
+  "screenshot_metrics": {
+    "SSIM": 0.429,
+    "PSNR": 14.268,
+    "FID": 110.246,
+    "R_ave": 0.457
+  },
+  "configuration_note": "CGA topk25.",
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\NEFU_JF_MAPS_CGA_TOP25_SORT1_AMOUNT0P1_POS0_40PLUS10_SEED1234_20261118\\checkpoints\\maps_v3_nefu_jf_cga_top25_sorted1_amount0p1_position0_40plus10_seed1234_20261118\\50_net_G.pth",
+  "checkpoint_size_bytes": 31572049,
+  "checkpoint_sha256": "5691d749363debfcc97136d4f8c83e2e48a7faefb078795a46b7195aab7b7869",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\NEFU_JF_MAPS_CGA_TOP25_SORT1_AMOUNT0P1_POS0_40PLUS10_SEED1234_20261118\\eval_epoch50_val441_native1024_20261119\\metrics_nefu_jf_val441_epoch50.json",
+  "metrics_source_sha256": "07ce9683ac3576863ddec311782f6b8c46fedcf3471263fab9468feec78c8398",
+  "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\NEFU_JF_MAPS_CGA_TOP25_SORT1_AMOUNT0P1_POS0_40PLUS10_SEED1234_20261118\\eval_epoch50_val441_native1024_20261119\\predictions\\maps_v3_nefu_jf_cga_top25_sorted1_amount0p1_position0_40plus10_seed1234_20261118\\val_50\\images\\fake_B1",
+  "validation_names_sha256": "b5985c2aed3b0232ef7140def863efc0833ac0429b8f16075eff23b980f49ee5",
+  "prediction_ids_match": true,
+  "additional_evidence": {}
+}

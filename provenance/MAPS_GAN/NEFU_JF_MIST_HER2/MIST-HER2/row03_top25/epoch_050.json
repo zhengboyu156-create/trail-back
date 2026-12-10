@@ -1,0 +1,42 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "MIST-HER2",
+  "configuration_id": "row03_top25",
+  "run_directory": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP25_REMOTE57817_EVAL_20261120",
+  "screenshot_row": "MIST-HER2 row 3",
+  "round": 50,
+  "evaluation_status": "COMPLETE",
+  "image_count": 1000,
+  "split": "valA/valB",
+  "metrics": {
+    "PSNR": {
+      "mean": 14.386558966975317,
+      "std": 2.6115697211968767
+    },
+    "SSIM": {
+      "mean": 0.20238144850016845,
+      "std": 0.07657956295374789
+    },
+    "R_content_gray": {
+      "mean": 0.8596808983731868,
+      "std": 0.045964273102656765
+    },
+    "FID": 42.055159902112734
+  },
+  "screenshot_metrics": {
+    "SSIM": 0.202,
+    "PSNR": 14.387,
+    "FID": 42.055,
+    "Rave": 0.796
+  },
+  "configuration_note": "CGA topk25, epoch50.",
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP25_REMOTE57817_EVAL_20261120\\checkpoints\\maps_v3_mist_her2_cga_top25_sorted1_amount0p1_position0_40plus10_seed1234\\50_net_G.pth",
+  "checkpoint_size_bytes": 31571586,
+  "checkpoint_sha256": "0e8f445a0faccd419433a9f4445c4a8663b0e2a7c3d703ce911daf33cc20763b",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\MIST_HER2_CGA_TOP25_REMOTE57817_EVAL_20261120\\eval_epoch50_val1000_native1024\\metrics_native.json",
+  "metrics_source_sha256": "f7ef6f5ab68eb5aa2d24075a19b14d9ec6a3dadc76b70729c25002bba847c45e",
+  "prediction_dir_local": null,
+  "validation_names_sha256": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
+  "prediction_ids_match": null,
+  "additional_evidence": {}
+}

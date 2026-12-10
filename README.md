@@ -11,3 +11,6 @@
 ## MIST-ER results and provenance
 
 [Open MIST-ER records](provenance/MIST_ER/README.md)
+## MAPS-GAN ablations
+
+[Open NEFU-JF / MIST-HER2 metrics and checkpoint provenance](provenance/MAPS_GAN/NEFU_JF_MIST_HER2/README.md)

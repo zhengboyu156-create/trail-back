@@ -1,0 +1,36 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "NEFU-JF",
+  "configuration_id": "row02_top50_cga_bes_cdm1",
+  "run_directory": "NEFU_JF_CGA_TOP50_POS0P1_CDM1_0P5_0P5_REMOTE36421_EVAL_20261122",
+  "screenshot_row": "NEFU-JF row 2",
+  "round": 50,
+  "evaluation_status": "COMPLETE",
+  "image_count": 441,
+  "split": "TrainValAB/valA+valB validation split",
+  "metrics": {
+    "PSNR": 14.254353643873124,
+    "SSIM": 0.4322869376321258,
+    "R_c_gray_Pearson": 0.7696785474565012,
+    "FID": 82.39465980722156,
+    "R_c": 0.7696785474565012,
+    "R_p": 0.1615035140280096,
+    "R_ave": 0.4655910307422554
+  },
+  "screenshot_metrics": {
+    "SSIM": 0.432,
+    "PSNR": 14.254,
+    "FID": 82.395,
+    "R_ave": 0.466
+  },
+  "configuration_note": "CGA topk50; BES 1/0.1/0.1; 2CDM 1/0.5/0.5.",
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\NEFU_JF_CGA_TOP50_POS0P1_CDM1_0P5_0P5_REMOTE36421_EVAL_20261122\\checkpoints\\maps_v3_nefu_jf_top50_sort1_amount0p1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234\\50_net_G.pth",
+  "checkpoint_size_bytes": 31571586,
+  "checkpoint_sha256": "f3ebb45afaed03263848d825a0f3508c910dc09f07865f973a3caf0a15c8dca6",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\NEFU_JF_CGA_TOP50_POS0P1_CDM1_0P5_0P5_REMOTE36421_EVAL_20261122\\eval_epoch50_val441_native1024_20261122\\metrics_nefu_jf_val441_epoch50.json",
+  "metrics_source_sha256": "e943f181a93f14c10d5e8a85930178224307fc265de6d46f0f1251522818fbb0",
+  "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\NEFU_JF_CGA_TOP50_POS0P1_CDM1_0P5_0P5_REMOTE36421_EVAL_20261122\\eval_epoch50_val441_native1024_20261122\\predictions\\maps_v3_nefu_jf_top50_sort1_amount0p1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234\\val_50\\images\\fake_B1",
+  "validation_names_sha256": "b5985c2aed3b0232ef7140def863efc0833ac0429b8f16075eff23b980f49ee5",
+  "prediction_ids_match": true,
+  "additional_evidence": {}
+}

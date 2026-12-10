@@ -1,0 +1,11 @@
+[
+  {
+    "method": "M2PL-GAN",
+    "dataset": "MIST-HER2",
+    "epoch": 75,
+    "checkpoint_local_path": "D:\\xuniranse\\M2PL_candidate_local_test_20261117\\checkpoints\\HER2\\75_net_G.pth",
+    "size_bytes": 31574529,
+    "sha256": "8d0eb7eab72c97f4e0cc2778b39c2f3a688bb1c78b52b8a43389ff13198e4a24",
+    "note": "No M2PL numeric result appears in screenshot; checkpoint provenance only."
+  }
+]

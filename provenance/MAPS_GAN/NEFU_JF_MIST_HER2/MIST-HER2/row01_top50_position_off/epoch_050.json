@@ -1,0 +1,68 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "MIST-HER2",
+  "configuration_id": "row01_top50_position_off",
+  "run_directory": "D:\\xuniranse\\实验结果整理\\对比实验\\MIST_HER2\\本地训练运行档案\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234",
+  "screenshot_row": "MIST-HER2 row 1",
+  "round": 50,
+  "evaluation_status": "metrics artifact present; source status field absent",
+  "image_count": 1000,
+  "split": null,
+  "metrics": {
+    "PSNR": {
+      "mean": 14.580445836100857,
+      "std": 2.656839430126403
+    },
+    "SSIM": {
+      "mean": 0.1938638292592017,
+      "std": 0.07914238195223494
+    },
+    "R_content_gray": {
+      "mean": 0.859856195406346,
+      "std": 0.05275118449421751
+    },
+    "FID": 41.55153039674224
+  },
+  "screenshot_metrics": {
+    "SSIM": 0.194,
+    "PSNR": 14.58,
+    "FID": 41.552,
+    "Rave": 0.852
+  },
+  "configuration_note": "Original V3 position-off run, epoch50.",
+  "checkpoint_local_path": "D:\\xuniranse\\MIST\\HER2-003\\HER2\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\50_net_G.pth",
+  "checkpoint_size_bytes": 31572049,
+  "checkpoint_sha256": "4f13196b7bae24d52a7d5e6984b77a5677c3a1ca69b949a0aa20b2023ab3e173",
+  "metrics_source_local": "D:\\xuniranse\\实验结果整理\\对比实验\\MIST_HER2\\本地训练运行档案\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\eval_epoch50_val1000_20261107\\metrics.json",
+  "metrics_source_sha256": "44b64bf53e6ac7b02b9be54516ab03234128b09bcc4d0daf5459efcce26d160c",
+  "prediction_dir_local": null,
+  "validation_names_sha256": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
+  "prediction_ids_match": null,
+  "additional_evidence": {
+    "rave_summary_local": "D:\\xuniranse\\实验结果整理\\对比实验\\MIST_HER2\\本地训练运行档案\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\eval_epoch50_val1000_20261107\\dabjsd_rave_summary.json",
+    "rave_summary_sha256": "178848251dca99d3b1e10edae658087ff842e7881665525a2467dfd3721e1717",
+    "rave_metrics": {
+      "dataset": "MAPS-GAN original V3 position-off epoch50 val1000 native1024",
+      "n": 1000,
+      "geometry": "native 1024x1024",
+      "pair_names_sha256": "a47a9ac7f92f668788afc9110d85c67cff02df068181f6e43b8e57446d5e11f5",
+      "DAB_JSD_mean": 0.0782933720060866,
+      "DAB_JSD_std_population": 0.08655999640482721,
+      "Rc_gray_mean_per_image": 0.859844985818642,
+      "Rc_gray_defined_pairs": 1000,
+      "Rc_gray_undefined_pairs": 0,
+      "Rp_DAB_IOD_proxy_Pearson_across_pairs": 0.8467060242406407,
+      "R_ave_proxy": 0.8532755050296413,
+      "R_ave_proxy_percent": 85.32755050296413,
+      "generated_to_real_mean_DAB_IOD_proxy_ratio": 0.8873985616584592,
+      "generated_DAB_IOD_proxy_mean": 145198.07487523937,
+      "real_DAB_IOD_proxy_mean": 163622.1661255329,
+      "protocol": {
+        "DAB_JSD": "Per-pair DAB softplus color-deconvolution intensity histograms; 256 bins; shared per-pair range [0,max(real,generated)]; epsilon 1e-10; natural-log Jensen-Shannon divergence (not square-root distance); report mean and population SD.",
+        "R_ave_proxy": "(Rc + Rp)/2. Rc is mean per-pair Pearson correlation between grayscale H&E and generated image. Rp is Pearson correlation across paired images between generated and real nonnegative H-DAB OD sums, using the legacy inverse stain matrix and -log10((RGB+1)/256). This is a proxy, not Fiji-calibrated IntDen or official validated R_ave."
+      },
+      "per_image_csv": "D:\\xuniranse\\MIST\\HER2-003\\HER2\\HER2_MAPS_V3_ORIGINAL_POSITION_OFF_20261106\\maps_v3_original_mist_position_off_40plus10_seed1234\\eval_epoch50_val1000_20261107\\dabjsd_rave_per_image.csv"
+    },
+    "note": "Screenshot Rave=0.852; local archived R_ave_proxy=0.8533. Keep both; metric implementation/rounding differs."
+  }
+}
