@@ -14,3 +14,7 @@
 ## MAPS-GAN ablations
 
 [Open NEFU-JF / MIST-HER2 metrics and checkpoint provenance](provenance/MAPS_GAN/NEFU_JF_MIST_HER2/README.md)
+
+## MAPS-GAN MIST HER2 / BCI position ablation
+
+[Open screenshot metrics and local provenance](provenance/MAPS_GAN/MIST_HER2_BCI_POSITION_ABLATION/README.md)
