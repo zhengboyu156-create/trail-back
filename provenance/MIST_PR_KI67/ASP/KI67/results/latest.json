@@ -1,0 +1,110 @@
+{
+  "method": "ASP",
+  "dataset": "KI67",
+  "evaluated_epoch_label": "latest",
+  "evaluation_status": "COMPLETE",
+  "metrics_status": "COMPLETE",
+  "metrics": {
+    "SSIM": 0.23528916863967114,
+    "PSNR": 14.608728874721026,
+    "FID": 40.38447367443706,
+    "R_c": 0.8519489096482935,
+    "R_p": 0.5125557123679456,
+    "R_ave": 0.6822523110081196
+  },
+  "image_count": 1000,
+  "inference_parameters": [
+    "E:\\anaconda3\\python.exe",
+    "test.py",
+    "--dataroot",
+    "D:\\xuniranse\\MIST\\Ki67-002\\Ki67\\TrainValAB",
+    "--name",
+    "KI67_train",
+    "--model",
+    "cpt",
+    "--checkpoints_dir",
+    "D:\\xuniranse\\mist 其他\\ASP\\KI67",
+    "--epoch",
+    "latest",
+    "--results_dir",
+    "D:\\xuniranse\\mist 其他\\results\\ASP\\KI67\\KI67_train\\predictions",
+    "--phase",
+    "val",
+    "--dataset_mode",
+    "aligned",
+    "--direction",
+    "AtoB",
+    "--preprocess",
+    "none",
+    "--load_size",
+    "1024",
+    "--crop_size",
+    "1024",
+    "--num_test",
+    "1000",
+    "--no_flip",
+    "--no_dropout",
+    "--eval",
+    "--num_threads",
+    "0",
+    "--batch_size",
+    "1",
+    "--gpu_ids",
+    "0",
+    "--CUT_mode",
+    "FastCUT",
+    "--netG",
+    "resnet_6blocks",
+    "--normG",
+    "instance",
+    "--weight_norm",
+    "spectral"
+  ],
+  "prediction_dir_local": "D:\\xuniranse\\mist 其他\\results\\ASP\\KI67\\KI67_train\\predictions\\KI67_train\\val_latest\\images\\fake_B",
+  "inference_status_local": "D:\\xuniranse\\mist 其他\\results\\ASP\\KI67\\KI67_train\\inference_status.json",
+  "inference_status_sha256": "c919263fd93b92782b7fff650e60634385104e64b285f0dfc6a4b468e6b00603",
+  "metrics_status_local": "D:\\xuniranse\\mist 其他\\results\\ASP\\KI67\\KI67_train\\metrics_status.json",
+  "metrics_status_sha256": "3b277efb41f01e5766457a9e829896ea2448cc6f387b1695c3d72ab31348c2c6",
+  "round_resolution": "Run argv explicitly selects --epoch latest. A numeric epoch is not inferred unless the tested checkpoint hash matches a numbered checkpoint.",
+  "identical_numbered_checkpoint_aliases": [
+    {
+      "checkpoint": "40_net_G.pth",
+      "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c"
+    },
+    {
+      "checkpoint": "latest_net_G.pth",
+      "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c"
+    }
+  ],
+  "checkpoint_files_available_at_inference": [
+    {
+      "checkpoint": "40_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\ASP\\KI67\\KI67_train\\40_net_G.pth",
+      "size_bytes": 31574529,
+      "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c"
+    },
+    {
+      "checkpoint": "latest_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\ASP\\KI67\\KI67_train\\latest_net_G.pth",
+      "size_bytes": 31574529,
+      "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c"
+    }
+  ],
+  "checkpoint_selected_by_inference": [
+    {
+      "checkpoint": "latest_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\ASP\\KI67\\KI67_train\\latest_net_G.pth",
+      "size_bytes": 31574529,
+      "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c"
+    }
+  ],
+  "cycleGAN_companion_checkpoint_not_loaded_for_AtoB_inference": [],
+  "verified_numeric_epoch_aliases_by_sha256": [
+    {
+      "numeric_checkpoint": "40_net_G.pth",
+      "epoch": "40",
+      "sha256": "7ae2b6dcaef515b01ae50b0e7702c8e98c3dc2a9d96ab04eb18bb81674b3039c"
+    }
+  ],
+  "epoch_interpretation": "epoch 40 (latest content hash matches numbered checkpoint)"
+}

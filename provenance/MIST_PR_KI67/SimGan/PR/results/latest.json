@@ -1,0 +1,96 @@
+{
+  "method": "SimGan",
+  "dataset": "PR",
+  "evaluated_epoch_label": "latest",
+  "evaluation_status": "COMPLETE",
+  "metrics_status": "COMPLETE",
+  "metrics": {
+    "SSIM": 0.1912609489999777,
+    "PSNR": 13.819145441225963,
+    "FID": 72.73667681068326,
+    "R_c": 0.9213031435558088,
+    "R_p": 0.4936348713094124,
+    "R_ave": 0.7074690074326107
+  },
+  "image_count": 1000,
+  "inference_parameters": [
+    "E:\\anaconda3\\python.exe",
+    "test.py",
+    "--dataroot",
+    "D:\\xuniranse\\MIST\\PR-001\\PR\\TrainValAB",
+    "--name",
+    "PR_train",
+    "--model",
+    "cut",
+    "--checkpoints_dir",
+    "D:\\xuniranse\\mist 其他\\SIM-GAN\\PR",
+    "--epoch",
+    "latest",
+    "--results_dir",
+    "D:\\xuniranse\\mist 其他\\results\\SIM-GAN\\PR\\PR_train\\predictions",
+    "--phase",
+    "val",
+    "--dataset_mode",
+    "aligned",
+    "--direction",
+    "AtoB",
+    "--preprocess",
+    "none",
+    "--load_size",
+    "1024",
+    "--crop_size",
+    "1024",
+    "--num_test",
+    "1000",
+    "--no_flip",
+    "--eval",
+    "--num_threads",
+    "0",
+    "--batch_size",
+    "1",
+    "--gpu_ids",
+    "0",
+    "--no_dropout",
+    "--CUT_mode",
+    "CUT",
+    "--flip_equivariance",
+    "False"
+  ],
+  "prediction_dir_local": "D:\\xuniranse\\mist 其他\\results\\SIM-GAN\\PR\\PR_train\\predictions\\PR_train\\val_latest\\images\\fake_B",
+  "inference_status_local": "D:\\xuniranse\\mist 其他\\results\\SIM-GAN\\PR\\PR_train\\inference_status.json",
+  "inference_status_sha256": "599ac783710fecf824987a66aafebbd07ebd7346eb101360b7a6311a0c7e0101",
+  "metrics_status_local": "D:\\xuniranse\\mist 其他\\results\\SIM-GAN\\PR\\PR_train\\metrics_status.json",
+  "metrics_status_sha256": "9808b3c95cc79a0ac6b8a2c4100a2d1dcaac7d7b73d6391c67b412b9b0cb0b72",
+  "round_resolution": "Run argv explicitly selects --epoch latest. A numeric epoch is not inferred unless the tested checkpoint hash matches a numbered checkpoint.",
+  "identical_numbered_checkpoint_aliases": [
+    {
+      "checkpoint": "latest_net_G.pth",
+      "sha256": "ac5e118172323446c90b21a6290e9643f6308cc2568a8e4ddb3980d3724c3218"
+    }
+  ],
+  "checkpoint_files_available_at_inference": [
+    {
+      "checkpoint": "110_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\PR\\PR_train\\110_net_G.pth",
+      "size_bytes": 31404991,
+      "sha256": "09022a18c4e2e1536dafab0ace0bd013b2dc0cd6de18c6d6aa8bdb786f278d22"
+    },
+    {
+      "checkpoint": "latest_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\PR\\PR_train\\latest_net_G.pth",
+      "size_bytes": 31404986,
+      "sha256": "ac5e118172323446c90b21a6290e9643f6308cc2568a8e4ddb3980d3724c3218"
+    }
+  ],
+  "checkpoint_selected_by_inference": [
+    {
+      "checkpoint": "latest_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\SIM-GAN\\PR\\PR_train\\latest_net_G.pth",
+      "size_bytes": 31404986,
+      "sha256": "ac5e118172323446c90b21a6290e9643f6308cc2568a8e4ddb3980d3724c3218"
+    }
+  ],
+  "cycleGAN_companion_checkpoint_not_loaded_for_AtoB_inference": [],
+  "verified_numeric_epoch_aliases_by_sha256": [],
+  "epoch_interpretation": "latest only; numeric epoch not established by checkpoint filename/hash"
+}

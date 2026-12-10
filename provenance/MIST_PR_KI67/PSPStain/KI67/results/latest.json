@@ -1,0 +1,114 @@
+{
+  "method": "PSPStain",
+  "dataset": "KI67",
+  "evaluated_epoch_label": "latest",
+  "evaluation_status": "COMPLETE",
+  "metrics_status": "COMPLETE",
+  "metrics": {
+    "SSIM": 0.22551137261649404,
+    "PSNR": 14.310507853114242,
+    "FID": 37.36886496486483,
+    "R_c": 0.8000314426528953,
+    "R_p": 0.7844708768741567,
+    "R_ave": 0.792251159763526
+  },
+  "image_count": 1000,
+  "inference_parameters": [
+    "E:\\anaconda3\\python.exe",
+    "test.py",
+    "--dataroot",
+    "D:\\xuniranse\\MIST\\Ki67-002\\Ki67\\TrainValAB",
+    "--name",
+    "KI67_train",
+    "--model",
+    "PSPStain",
+    "--checkpoints_dir",
+    "D:\\xuniranse\\mist 其他\\PSPStain\\KI67",
+    "--epoch",
+    "latest",
+    "--results_dir",
+    "D:\\xuniranse\\mist 其他\\results\\PSPStain\\KI67\\KI67_train\\predictions",
+    "--phase",
+    "val",
+    "--dataset_mode",
+    "aligned",
+    "--direction",
+    "AtoB",
+    "--preprocess",
+    "none",
+    "--load_size",
+    "1024",
+    "--crop_size",
+    "1024",
+    "--num_test",
+    "1000",
+    "--no_flip",
+    "--no_dropout",
+    "--eval",
+    "--num_threads",
+    "0",
+    "--batch_size",
+    "1",
+    "--gpu_ids",
+    "0",
+    "--CUT_mode",
+    "FastCUT",
+    "--netG",
+    "resnet_6blocks",
+    "--normG",
+    "instance",
+    "--weight_norm",
+    "spectral",
+    "--ndf",
+    "32",
+    "--n_layers_D",
+    "5"
+  ],
+  "prediction_dir_local": "D:\\xuniranse\\mist 其他\\results\\PSPStain\\KI67\\KI67_train\\predictions\\KI67_train\\val_latest\\images\\fake_B",
+  "inference_status_local": "D:\\xuniranse\\mist 其他\\results\\PSPStain\\KI67\\KI67_train\\inference_status.json",
+  "inference_status_sha256": "fdafad5e00026dec0d1eb0a7a1ea72b0a82ce0ac6e878d1987758b7f4c9b90ca",
+  "metrics_status_local": "D:\\xuniranse\\mist 其他\\results\\PSPStain\\KI67\\KI67_train\\metrics_status.json",
+  "metrics_status_sha256": "b18acdb2d18708a4267be45c4df5fc0c36942c6315c3260a9eeaebcf9ed06f08",
+  "round_resolution": "Run argv explicitly selects --epoch latest. A numeric epoch is not inferred unless the tested checkpoint hash matches a numbered checkpoint.",
+  "identical_numbered_checkpoint_aliases": [
+    {
+      "checkpoint": "80_net_G.pth",
+      "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc"
+    },
+    {
+      "checkpoint": "latest_net_G.pth",
+      "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc"
+    }
+  ],
+  "checkpoint_files_available_at_inference": [
+    {
+      "checkpoint": "80_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\KI67\\KI67_train\\80_net_G.pth",
+      "size_bytes": 31574529,
+      "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc"
+    },
+    {
+      "checkpoint": "latest_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\KI67\\KI67_train\\latest_net_G.pth",
+      "size_bytes": 31574529,
+      "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc"
+    }
+  ],
+  "checkpoint_selected_by_inference": [
+    {
+      "checkpoint": "latest_net_G.pth",
+      "local_path": "D:\\xuniranse\\mist 其他\\PSPStain\\KI67\\KI67_train\\latest_net_G.pth",
+      "size_bytes": 31574529,
+      "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc"
+    }
+  ],
+  "cycleGAN_companion_checkpoint_not_loaded_for_AtoB_inference": [],
+  "verified_numeric_epoch_aliases_by_sha256": [
+    {
+      "numeric_checkpoint": "80_net_G.pth",
+      "epoch": "80",
+      "sha256": "95352291e9358170e922cd396740156a3a64346f2277a2d08597fc642d4b24dc"
+    }
+  ],
+  "epoch_interpretation": "epoch 80 (latest content hash matches numbered checkpoint)"
+}

@@ -11,3 +11,9 @@ Checkpoint binaries are not included. See the dataset/epoch records and the mast
 
 - [epoch_050](KI67/epoch_050.json) — `50_net_G.pth`, 45570633 bytes, SHA-256 `2c5d9671262d5caf80432e8b9fdb887dd3406b5d672834ca0a17a90f7ea8ae74`
 - [latest](KI67/latest.json) — `latest_net_G.pth`, 45570633 bytes, SHA-256 `2c5d9671262d5caf80432e8b9fdb887dd3406b5d672834ca0a17a90f7ea8ae74`
+
+## Evaluation results
+
+Each result record distinguishes the checkpoint selected by the inference command from other files that happened to be present. If the run selected `latest`, a numeric epoch is assigned only when its SHA-256 matches a numbered checkpoint.
+- [PR latest](PR/results/latest.json)
+- [KI67 latest](KI67/results/latest.json)

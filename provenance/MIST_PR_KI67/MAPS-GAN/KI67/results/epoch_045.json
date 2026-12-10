@@ -1,0 +1,36 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "KI67",
+  "epoch": 45,
+  "evaluation_kind": "formal",
+  "status": "COMPLETE",
+  "split": "TrainValAB/valA+valB validation split",
+  "image_count": 1000,
+  "metrics": {
+    "PSNR": 14.456520783062638,
+    "SSIM": 0.24214383506800052,
+    "R_c_gray_Pearson": 0.7914226021474903,
+    "FID": 34.65306354467975,
+    "R_c": 0.7914226021474903,
+    "R_p": 0.7841211479377036,
+    "R_ave": 0.7877718750425969
+  },
+  "fiji": {
+    "executable": "D:\\Fiji\\Fiji\\fiji-windows-x64.exe",
+    "macro": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\eval_epoch45_val1000_native1024_20261125\\fiji_ascii\\batch_fiji.ijm",
+    "method": "Colour Deconvolution H-DAB Colour_2, 8-bit, whole-image IntDen, no threshold/ROI",
+    "real_csv": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\eval_epoch45_val1000_native1024_20261125\\fiji_ascii\\real_valB\\intden.csv",
+    "generated_csv": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\eval_epoch45_val1000_native1024_20261125\\fiji_ascii\\generated_valB\\intden.csv",
+    "real_rows": 1000,
+    "generated_rows": 1000,
+    "real_exit_code": 1,
+    "generated_exit_code": 1
+  },
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\checkpoints\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\45_net_G.pth",
+  "checkpoint_sha256": "a63571ab17aacc1d9c1735477c35943b678babfd2c1ace9de996f6e9460cbebd",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\eval_epoch45_val1000_native1024_20261125\\metrics_mist_ki67_val1000_epoch45.json",
+  "metrics_source_sha256": "84b83870bc98fc1c02550cd6c49e0b038b97df2a38d4facd745632af7f4f0392",
+  "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\MIST_KI67_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261124\\eval_epoch45_val1000_native1024_20261125\\predictions\\maps_v3_mist_ki67_cga50_sort1_amount1_pos0p1_cdm1_0p5_0p5_40plus10_seed1234_20261124\\val_45\\images\\fake_B1",
+  "validation_names_sha256": "1041c36b4491a8b95929678c1db402dc89864fc34e759f2775d9898031cb4861",
+  "prediction_ids_match": true
+}
