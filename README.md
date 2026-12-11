@@ -18,3 +18,7 @@
 ## MAPS-GAN MIST HER2 / BCI position ablation
 
 [Open screenshot metrics and local provenance](provenance/MAPS_GAN/MIST_HER2_BCI_POSITION_ABLATION/README.md)
+
+## Week 11 MAPS-GAN ablations
+
+[Open MIST-PR / MIST-ER provenance for slide 11](provenance/MAPS_GAN/WEEK11_ABLATION/README.md)

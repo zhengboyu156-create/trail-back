@@ -1,0 +1,45 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "MIST-ER",
+  "week11_slide": 11,
+  "table_row": 2,
+  "epoch": 45,
+  "evaluation_status": "COMPLETE",
+  "image_count": 1000,
+  "split": "TrainValAB/valA+valB validation split",
+  "configuration_id": "remote57817_epoch45",
+  "run_directory": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote57817_epoch45",
+  "screenshot_metrics": {
+    "SSIM": 0.215,
+    "PSNR": 14.393,
+    "FID": 41.533,
+    "Rave": 0.812
+  },
+  "local_evaluation_metrics": {
+    "SSIM": 0.21531718451585646,
+    "PSNR": 14.392860589323488,
+    "FID": 41.53157280652965,
+    "R_c": 0.8448187633461672,
+    "R_p": 0.8576675667671891,
+    "R_ave": 0.8512431650566782
+  },
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote57817\\maps_v3_mist_er_nocga_uniform_bes1_1_0p5_cdm2_inner0p5_0p25_0p25_40plus10_seed1234_formal_repeat20261206\\45_net_G.pth",
+  "checkpoint_sha256": "3679c51e8fb98a4a4589d4d93e673f0a7f4a55c77baaf88e99a7b4c5d87dfad9",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote57817_epoch45\\metrics_mist_er_val1000_epoch45.json",
+  "metrics_source_sha256": "d535560cd8e88775d3ce676bc6a194f3f88997fce7c73ed7de0a69a0ed40b4d1",
+  "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\MIST_ER_ABLATION_EPOCH40_45_50_EVAL_LOCAL_20261208\\remote57817_epoch45\\predictions\\maps_v3_mist_er_nocga_uniform_bes1_1_0p5_cdm2_inner0p5_0p25_0p25_40plus10_seed1234_formal_repeat20261206\\val_45\\images\\fake_B1",
+  "source_commit": null,
+  "source_root": "D:\\xuniranse\\MAPS-V3\\MIST_ER_MAPS_CGA50_SORT1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_SEED1234_20261125\\source",
+  "validation_names_sha256": "dbc06dba88f3fec72260e3565482cb8aebd63c24cdf6fa1acea31c7a4f27b00d",
+  "prediction_ids_match": true,
+  "metric_protocol": {
+    "PSNR_SSIM": "mean of per-image RGB metrics, uint8 data_range=255",
+    "R_c": "mean of per-image grayscale Pearson correlations between prediction and H&E source",
+    "R_p": "Pearson correlation of per-image Fiji IntDen values, real IHC versus generated IHC",
+    "R_ave": "(R_c + R_p) / 2",
+    "FID": "pytorch-fid InceptionV3 2048 features; batch size 4"
+  },
+  "notes": [
+    "Slide Rave=0.812 differs from the matched local metrics JSON R_ave=0.851243; SSIM/PSNR/FID agree at displayed precision. Preserve the discrepancy; the JSON does not verify the slide Rave value."
+  ]
+}

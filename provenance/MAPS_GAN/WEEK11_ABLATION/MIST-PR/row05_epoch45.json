@@ -1,0 +1,45 @@
+{
+  "method": "MAPS-GAN",
+  "dataset": "MIST-PR",
+  "week11_slide": 11,
+  "table_row": 5,
+  "epoch": 45,
+  "evaluation_status": "COMPLETE",
+  "image_count": 1000,
+  "split": "official PR testing set stored in TrainValAB/valA+valB",
+  "configuration_id": "MIST_PR_CGA50_BES1_1_0P5_NOCMD_REMOTE57817_EPOCH40_45_EVAL_LOCAL_20261203",
+  "run_directory": "D:\\xuniranse\\MAPS-V3\\MIST_PR_CGA50_BES1_1_0P5_NOCMD_REMOTE57817_EPOCH40_45_EVAL_LOCAL_20261203",
+  "screenshot_metrics": {
+    "SSIM": 0.205,
+    "PSNR": 14.031,
+    "FID": 42.825,
+    "Rave": 0.865
+  },
+  "local_evaluation_metrics": {
+    "SSIM": 0.20482281958109944,
+    "PSNR": 14.031284454144199,
+    "FID": 42.825428804575324,
+    "R_c": 0.8746865662685012,
+    "R_p": 0.8542242077689157,
+    "R_ave": 0.8644553870187084
+  },
+  "checkpoint_local_path": "D:\\xuniranse\\MAPS-V3\\MIST_PR_CGA50_BES1_1_0P5_NOCMD_REMOTE57817_EPOCH50_EVAL_LOCAL_20261203\\checkpoints\\maps_v3_mist_pr_cga50_bes1_1_0p5_nocdm_40plus10_seed1234_20261202\\45_net_G.pth",
+  "checkpoint_sha256": "5e51be8076a2d3a103c820b5eac5d7990afa68e74322a38fea308ebaacfe7307",
+  "metrics_source_local": "D:\\xuniranse\\MAPS-V3\\MIST_PR_CGA50_BES1_1_0P5_NOCMD_REMOTE57817_EPOCH40_45_EVAL_LOCAL_20261203\\epoch45\\metrics_mist_pr_test1000_epoch45.json",
+  "metrics_source_sha256": "9b923e5efa36c8d0f145c09fa9ca1fc15e164c47182dfcd3774c0237cc698da2",
+  "prediction_dir_local": "D:\\xuniranse\\MAPS-V3\\MIST_PR_CGA50_BES1_1_0P5_NOCMD_REMOTE57817_EPOCH40_45_EVAL_LOCAL_20261203\\epoch45\\predictions\\maps_v3_mist_pr_cga50_bes1_1_0p5_nocdm_40plus10_seed1234_20261202\\val_45\\images\\fake_B1",
+  "source_commit": "38074ab423a69401a4f4aa8885b01d6250b1a054",
+  "source_root": "D:\\xuniranse\\MAPS-V3\\MIST_PR_NOCGA_UNIFORM_BES1_1_AMOUNT1_POS0P1_CDM1_0P5_0P5_40PLUS10_EPOCH50_EVAL_20261130\\source",
+  "validation_names_sha256": "90bdf76dc052f25db154cac9972e88e613f68dabb45d84d61006799859f1c926",
+  "prediction_ids_match": true,
+  "metric_protocol": {
+    "PSNR_SSIM": "mean of per-image RGB metrics, uint8 data_range=255",
+    "R_c": "mean of per-image grayscale Pearson correlations between prediction and H&E source",
+    "R_p": "Pearson correlation of per-image Fiji IntDen values, real IHC versus generated IHC",
+    "R_ave": "(R_c + R_p) / 2",
+    "FID": "pytorch-fid InceptionV3 2048 features; batch size 4"
+  },
+  "notes": [
+    "Slide Rave=0.865; local metrics JSON R_ave=0.864455. SSIM/PSNR/FID align at displayed precision. Retain the exact source value and screenshot value separately."
+  ]
+}
