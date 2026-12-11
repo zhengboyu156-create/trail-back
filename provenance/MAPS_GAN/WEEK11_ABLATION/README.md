@@ -12,4 +12,4 @@ Seven previously unindexed PR/ER table entries are linked here to local evaluati
 | 6 | MIST-PR | 45 | [MIST-PR/row06_epoch45.json](MIST-PR/row06_epoch45.json) |
 | 6 | MIST-ER | 40 | [MIST-ER/row06_epoch40.json](MIST-ER/row06_epoch40.json) |
 
-Discrepancies retained explicitly: row 2 MIST-ER slide Rave=0.812 vs local JSON R_ave=0.851243; row 4 MIST-PR slide FID=57.721 vs local JSON FID=57.927999; row 5 MIST-PR slide Rave=0.865 vs local JSON R_ave=0.864455. Other listed metrics align at displayed precision. These records preserve both source and screenshot values without selecting a formal result.
+Remaining discrepancy: row 2 MIST-ER FID is 41.533 in the corrected slide and 41.531573 in the local metrics JSON (difference about 0.0014). The three previously flagged Rave/FID values were corrected in the slide and now align with the local records at displayed precision.

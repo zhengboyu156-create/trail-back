@@ -13,7 +13,7 @@
     "SSIM": 0.205,
     "PSNR": 14.031,
     "FID": 42.825,
-    "Rave": 0.865
+    "Rave": 0.864
   },
   "local_evaluation_metrics": {
     "SSIM": 0.20482281958109944,
@@ -39,7 +39,5 @@
     "R_ave": "(R_c + R_p) / 2",
     "FID": "pytorch-fid InceptionV3 2048 features; batch size 4"
   },
-  "notes": [
-    "Slide Rave=0.865; local metrics JSON R_ave=0.864455. SSIM/PSNR/FID align at displayed precision. Retain the exact source value and screenshot value separately."
-  ]
+  "notes": []
 }

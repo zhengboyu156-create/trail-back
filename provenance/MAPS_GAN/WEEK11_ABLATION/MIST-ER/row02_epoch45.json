@@ -13,7 +13,7 @@
     "SSIM": 0.215,
     "PSNR": 14.393,
     "FID": 41.533,
-    "Rave": 0.812
+    "Rave": 0.851
   },
   "local_evaluation_metrics": {
     "SSIM": 0.21531718451585646,
@@ -40,6 +40,6 @@
     "FID": "pytorch-fid InceptionV3 2048 features; batch size 4"
   },
   "notes": [
-    "Slide Rave=0.812 differs from the matched local metrics JSON R_ave=0.851243; SSIM/PSNR/FID agree at displayed precision. Preserve the discrepancy; the JSON does not verify the slide Rave value."
+    "Slide Rave was corrected to 0.851 and now agrees at displayed precision. The slide FID is 41.533 while source JSON FID is 41.531573; preserve both values (difference about 0.0014)."
   ]
 }
