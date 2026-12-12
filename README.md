@@ -22,3 +22,7 @@
 ## Week 11 MAPS-GAN ablations
 
 [Open MIST-PR / MIST-ER provenance for slide 11](provenance/MAPS_GAN/WEEK11_ABLATION/README.md)
+
+## BSPC manuscript CONCH ablations
+
+[Open recovered BSPC CONCH ablation metrics and checkpoint provenance](provenance/PSM_MIL_BSPC_ABLATIONS/README.md)

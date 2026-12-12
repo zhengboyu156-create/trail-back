@@ -1,0 +1,24 @@
+{
+  "included_extensions": [
+    ".json",
+    ".csv",
+    ".txt",
+    ".md"
+  ],
+  "included_content": [
+    "run configs",
+    "five-fold test metric JSONs",
+    "aggregate result and summary CSVs",
+    "experiment configuration text",
+    "manifests and checkpoint hashes"
+  ],
+  "excluded": [
+    "checkpoint binaries",
+    "feature embeddings",
+    "images",
+    "arrays",
+    "split CSVs",
+    "per-slide predictions"
+  ],
+  "repo_public": true
+}

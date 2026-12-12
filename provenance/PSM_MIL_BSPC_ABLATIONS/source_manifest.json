@@ -1,0 +1,20 @@
+{
+  "scope": "BSPC manuscript CONCH ablation rows and local run evidence located in this follow-up",
+  "manuscript": {
+    "local_path": "C:\\Users\\Administrator\\Desktop\\Manuscript_BSPC(1).tex",
+    "sha256": "c93d7a95b012fd2d03760df71e7287922888bbe3780ef56d7c10e1d1fbea0aea"
+  },
+  "result_archive_root": "C:\\Users\\Administrator\\Desktop\\实验结果汇总",
+  "legacy_audit": {
+    "local_path": "C:\\Users\\Administrator\\Desktop\\实验结果汇总\\paper_table_mean_std_audit.csv",
+    "included_in_repository": false,
+    "note": "Not copied because its row labels/metric selection are stale relative to the current manuscript."
+  },
+  "generated_utc": "2026-12-12T10:19:50Z",
+  "excluded_from_repository": [
+    "model weights (*.pt, *.pth, *.ckpt)",
+    "images and arrays",
+    "split CSVs and per-slide predictions",
+    "credential material"
+  ]
+}
