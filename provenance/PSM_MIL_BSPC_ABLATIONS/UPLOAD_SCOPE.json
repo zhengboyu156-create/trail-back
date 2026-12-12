@@ -7,7 +7,7 @@
   ],
   "included_content": [
     "full 78-cell manuscript ablation table reconciliation",
-    "five-fold test metric JSONs for 76 unique run and metric-mode evidence sets",
+    "five-fold test metric JSONs for 77 unique run and metric-mode evidence sets",
     "run configurations and available aggregate result files",
     "table-cell to raw evidence index",
     "fold-level checkpoint paths, availability, sizes, and SHA-256 hashes",
