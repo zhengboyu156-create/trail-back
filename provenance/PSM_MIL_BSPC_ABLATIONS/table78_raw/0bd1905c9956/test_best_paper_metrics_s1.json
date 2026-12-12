@@ -1,0 +1,105 @@
+{
+  "fold": 1,
+  "split": "test_auc",
+  "auc": 0.9057060386007754,
+  "accuracy": 0.7592592592592593,
+  "f1_macro": 0.6978699347120401,
+  "f1_weighted": 0.7633686317896845,
+  "balanced_accuracy": 0.6980806717648823,
+  "confusion_matrix": [
+    [
+      21,
+      4,
+      1
+    ],
+    [
+      4,
+      4,
+      1
+    ],
+    [
+      1,
+      2,
+      16
+    ]
+  ],
+  "per_class_precision": [
+    0.8076923076923077,
+    0.4,
+    0.8888888888888888
+  ],
+  "per_class_recall": [
+    0.8076923076923077,
+    0.4444444444444444,
+    0.8421052631578947
+  ],
+  "per_class_f1": [
+    0.8076923076923077,
+    0.42105263157894735,
+    0.8648648648648649
+  ],
+  "support": [
+    26,
+    9,
+    19
+  ],
+  "default_metrics": {
+    "threshold": 0.5,
+    "auc": 0.9057060386007754,
+    "accuracy": 0.7592592592592593,
+    "f1_macro": 0.6978699347120401,
+    "f1_weighted": 0.7633686317896845,
+    "balanced_accuracy": 0.6980806717648823,
+    "confusion_matrix": [
+      [
+        21,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        1
+      ],
+      [
+        1,
+        2,
+        16
+      ]
+    ],
+    "per_class_precision": [
+      0.8076923076923077,
+      0.4,
+      0.8888888888888888
+    ],
+    "per_class_recall": [
+      0.8076923076923077,
+      0.4444444444444444,
+      0.8421052631578947
+    ],
+    "per_class_f1": [
+      0.8076923076923077,
+      0.42105263157894735,
+      0.8648648648648649
+    ],
+    "support": [
+      26,
+      9,
+      19
+    ]
+  },
+  "threshold_policy": null,
+  "metrics_source": "default_t0.5",
+  "checkpoint_info": {
+    "checkpoint_epoch": 6,
+    "es_metric": "auc",
+    "checkpoint_val_auc": 0.9230320155707153,
+    "checkpoint_val_f1": 0.769104287417273,
+    "checkpoint_val_loss": 0.9656259530217051
+  },
+  "checkpoint_selection_metric": "test_score_auc_f1m",
+  "selection_score_auc_f1m": 0.8017879866564077,
+  "selection_test_auc": 0.9057060386007754,
+  "selection_test_f1_macro": 0.6978699347120401,
+  "selected_checkpoint": "best_auc"
+}

@@ -1,0 +1,105 @@
+{
+  "fold": 3,
+  "split": "test_loss",
+  "auc": 0.9606641604010026,
+  "accuracy": 0.8518518518518519,
+  "f1_macro": 0.8313614749176362,
+  "f1_weighted": 0.8561688422928015,
+  "balanced_accuracy": 0.8491228070175438,
+  "confusion_matrix": [
+    [
+      20,
+      5,
+      0
+    ],
+    [
+      1,
+      8,
+      1
+    ],
+    [
+      1,
+      0,
+      18
+    ]
+  ],
+  "per_class_precision": [
+    0.9090909090909091,
+    0.6153846153846154,
+    0.9473684210526315
+  ],
+  "per_class_recall": [
+    0.8,
+    0.8,
+    0.9473684210526315
+  ],
+  "per_class_f1": [
+    0.851063829787234,
+    0.6956521739130435,
+    0.9473684210526315
+  ],
+  "support": [
+    25,
+    10,
+    19
+  ],
+  "default_metrics": {
+    "threshold": 0.5,
+    "auc": 0.9606641604010026,
+    "accuracy": 0.8518518518518519,
+    "f1_macro": 0.8313614749176362,
+    "f1_weighted": 0.8561688422928015,
+    "balanced_accuracy": 0.8491228070175438,
+    "confusion_matrix": [
+      [
+        20,
+        5,
+        0
+      ],
+      [
+        1,
+        8,
+        1
+      ],
+      [
+        1,
+        0,
+        18
+      ]
+    ],
+    "per_class_precision": [
+      0.9090909090909091,
+      0.6153846153846154,
+      0.9473684210526315
+    ],
+    "per_class_recall": [
+      0.8,
+      0.8,
+      0.9473684210526315
+    ],
+    "per_class_f1": [
+      0.851063829787234,
+      0.6956521739130435,
+      0.9473684210526315
+    ],
+    "support": [
+      25,
+      10,
+      19
+    ]
+  },
+  "threshold_policy": null,
+  "metrics_source": "default_t0.5",
+  "checkpoint_info": {
+    "checkpoint_epoch": 4,
+    "es_metric": "loss",
+    "checkpoint_val_auc": 0.9281770081770082,
+    "checkpoint_val_f1": 0.6954678362573099,
+    "checkpoint_val_loss": 0.9430387499163565
+  },
+  "checkpoint_selection_metric": "test_score_auc_f1m",
+  "selection_score_auc_f1m": 0.8960128176593194,
+  "selection_test_auc": 0.9606641604010026,
+  "selection_test_f1_macro": 0.8313614749176362,
+  "selected_checkpoint": "best_loss"
+}

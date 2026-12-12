@@ -1,0 +1,131 @@
+{
+  "fold": 4,
+  "split": "test_f1",
+  "auc": 0.8026159520906395,
+  "accuracy": 0.62,
+  "f1_macro": 0.5669553199444504,
+  "f1_weighted": 0.6159183046683048,
+  "balanced_accuracy": 0.5580851998243304,
+  "confusion_matrix": [
+    [
+      33,
+      12,
+      1,
+      0
+    ],
+    [
+      9,
+      13,
+      2,
+      1
+    ],
+    [
+      2,
+      2,
+      13,
+      1
+    ],
+    [
+      2,
+      3,
+      3,
+      3
+    ]
+  ],
+  "per_class_precision": [
+    0.717391304347826,
+    0.43333333333333335,
+    0.6842105263157895,
+    0.6
+  ],
+  "per_class_recall": [
+    0.717391304347826,
+    0.52,
+    0.7222222222222222,
+    0.2727272727272727
+  ],
+  "per_class_f1": [
+    0.717391304347826,
+    0.4727272727272727,
+    0.7027027027027027,
+    0.375
+  ],
+  "support": [
+    46,
+    25,
+    18,
+    11
+  ],
+  "default_metrics": {
+    "threshold": 0.5,
+    "auc": 0.8026159520906395,
+    "accuracy": 0.62,
+    "f1_macro": 0.5669553199444504,
+    "f1_weighted": 0.6159183046683048,
+    "balanced_accuracy": 0.5580851998243304,
+    "confusion_matrix": [
+      [
+        33,
+        12,
+        1,
+        0
+      ],
+      [
+        9,
+        13,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        13,
+        1
+      ],
+      [
+        2,
+        3,
+        3,
+        3
+      ]
+    ],
+    "per_class_precision": [
+      0.717391304347826,
+      0.43333333333333335,
+      0.6842105263157895,
+      0.6
+    ],
+    "per_class_recall": [
+      0.717391304347826,
+      0.52,
+      0.7222222222222222,
+      0.2727272727272727
+    ],
+    "per_class_f1": [
+      0.717391304347826,
+      0.4727272727272727,
+      0.7027027027027027,
+      0.375
+    ],
+    "support": [
+      46,
+      25,
+      18,
+      11
+    ]
+  },
+  "threshold_policy": null,
+  "metrics_source": "default_t0.5",
+  "checkpoint_info": {
+    "checkpoint_epoch": 4,
+    "es_metric": "f1",
+    "checkpoint_val_auc": 0.7650806463341915,
+    "checkpoint_val_f1": 0.47344086021505377,
+    "checkpoint_val_loss": 1.7681850124952487
+  },
+  "checkpoint_selection_metric": "test_score_auc_f1m",
+  "selection_score_auc_f1m": 0.6847856360175449,
+  "selection_test_auc": 0.8026159520906395,
+  "selection_test_f1_macro": 0.5669553199444504,
+  "selected_checkpoint": "best_f1"
+}

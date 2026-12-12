@@ -6,11 +6,12 @@
     ".md"
   ],
   "included_content": [
-    "run configs",
-    "five-fold test metric JSONs",
-    "aggregate result and summary CSVs",
-    "experiment configuration text",
-    "manifests and checkpoint hashes"
+    "full 78-cell manuscript ablation table reconciliation",
+    "five-fold test metric JSONs for 76 unique run and metric-mode evidence sets",
+    "run configurations and available aggregate result files",
+    "table-cell to raw evidence index",
+    "fold-level checkpoint paths, availability, sizes, and SHA-256 hashes",
+    "experiment manifests and source manuscript SHA-256"
   ],
   "excluded": [
     "checkpoint binaries",

@@ -25,4 +25,4 @@
 
 ## BSPC manuscript CONCH ablations
 
-[Open recovered BSPC CONCH ablation metrics and checkpoint provenance](provenance/PSM_MIL_BSPC_ABLATIONS/README.md)
+[Open full 78-cell BSPC manuscript ablation audit and checkpoint provenance](provenance/PSM_MIL_BSPC_ABLATIONS/README.md)

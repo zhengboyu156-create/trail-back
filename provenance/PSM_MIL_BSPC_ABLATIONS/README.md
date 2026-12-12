@@ -1,35 +1,31 @@
-# BSPC manuscript CONCH ablation provenance
+# BSPC manuscript ablation provenance
 
-This record contains the locally recovered run evidence for the CONCH ablation rows in `Manuscript_BSPC(1).tex`. The source manuscript SHA-256 and the local archive location are recorded in [`source_manifest.json`](source_manifest.json).
+This directory audits every one of the 78 dataset-by-condition cells in the current `Manuscript_BSPC(1).tex`. The manuscript source SHA-256 and original local archive location are recorded in [`source_manifest.json`](source_manifest.json).
 
-The manifest covers the runs explicitly recovered and compared in this pass; it does not claim that all 78 ablation table cells have a verified matching checkpoint.
+## Full 78-cell audit
 
-## What is recorded
+- [`ablation_table_78.csv`](ablation_table_78.csv) records the manuscript values, locally observed five-fold statistics, candidate run and metric mode, checkpoint destination, evidence IDs, and the row-level reconciliation status.
+- [`table78_raw_evidence_index.csv`](table78_raw_evidence_index.csv) maps each table cell to its copied five-fold metric JSONs, run configuration, and available aggregate run files. It covers 76 unique run-and-metric-mode evidence sets across 82 table-cell links.
+- [`table_cell_checkpoint_manifest.csv`](table_cell_checkpoint_manifest.csv) records each candidate fold checkpoint path, availability, file size, and SHA-256. It contains 410 table-cell/evidence/fold records, including 380 verified candidate checkpoint hashes and 30 missing checkpoint records.
+- [`table78_raw/`](table78_raw/) contains the referenced aggregate metrics and configuration evidence. It excludes model weight files.
 
-- [`experiment_manifest.csv`](experiment_manifest.csv) lists each recovered run and metric mode, the observed five-fold mean and population and sample standard deviations, the manuscript target, the local run directory, checkpoint availability, and the recovery status.
-- [`checkpoint_manifest.csv`](checkpoint_manifest.csv) lists the fold checkpoint selected by each metric record, its local path, byte size, and SHA-256. Checkpoint binaries are not included in this repository.
-- [`raw/`](raw/) contains the selected five-fold aggregate metric JSON files, run configurations, and available aggregate result/configuration text files. Split lists, per-slide predictions, images, arrays, and model weights are excluded.
-- [`UPLOAD_SHA256SUMS.csv`](UPLOAD_SHA256SUMS.csv) contains hashes for the uploaded raw files. [`UPLOAD_SCOPE.json`](UPLOAD_SCOPE.json) records the inclusion and exclusion rules.
+The reconciliation compares the rounded manuscript means against the five-fold metrics and checks each reported standard deviation against either the population or sample standard deviation. It does not treat a same-name directory, a near match, or a metric assembled from multiple runs as an exact experiment match.
 
-All metric values in the manifest are percentages. Both population and sample standard deviations are reported over the five folds because the manuscript's rows use different conventions. The fold JSONs retain the underlying values and checkpoint selection metadata.
+| Audit status | Cells | Meaning |
+| --- | ---: | --- |
+| Exact metrics and five fold checkpoints | 66 | One local metric mode reproduces the manuscript row, and all five selected fold checkpoint files were found and hashed. |
+| Exact metrics, checkpoints missing | 6 | The five-fold metrics reproduce the table, but the configured local checkpoint destination has no matching weight files. |
+| Candidate found, no exact metric match | 3 | Local candidate runs and weights exist, but their five-fold statistics do not reproduce the table cell. |
+| Metric-mode composite | 1 | BRACS7 5× text=no uses means matching `test_auc` and standard deviations matching `test_best`; no single mode reproduces the row. |
+| Multi-run composite | 1 | BRACS7 5×+10× appears to combine the standard run's AUC/standard deviations with the prompt-optimized run's BACC/F1m means. |
+| Same-name run, no exact metric match | 1 | A BRCA4 Shared-text run exists, but none of its recorded metric modes reproduces the manuscript row. |
 
-## Exact metric and weight matches recovered
+The 12 cells without a complete exact metric-and-checkpoint match are still visible in the audit. Six have exact metrics but no local fold weights: BRACS7 20× text=yes and five BRACS7 auxiliary-loss settings. The other six do not have a single matching run: BRACS3 5×+20×, BRACS3 10×+20×, BRACS3 auxiliary lambda=0.45, BRCA4 Shared text, BRACS7 5× text=no, and BRACS7 5×+10×. Their candidate or component evidence is labeled as such and is not represented as a verified match.
 
-The current manuscript values match locally available five-fold metric records and corresponding fold checkpoints for:
+## Earlier focused evidence manifest
 
-- BRACS7: Random Semantic, Class-shuffled Semantic, No Prototype Prediction, and Shared text.
-- BRACS3: Shared text.
+The original focused manifests remain available: [`experiment_manifest.csv`](experiment_manifest.csv) describes individually recovered runs and metric modes, and [`checkpoint_manifest.csv`](checkpoint_manifest.csv) lists the fold checkpoint hashes from that initial focused recovery. The 78-cell reconciliation and expanded evidence links are provided by the three table-specific files above.
 
-Three local BRACS7 5× text=no directories contain the same five-fold metrics and weights, but no single metric mode reproduces the manuscript row: its AUC, BACC, and F1m means match `test_auc`, while the three standard deviations match `test_best`. Both metric modes and their selected checkpoint hashes are listed. The identical records do not establish independent repetitions.
+## Public repository contents
 
-## Rows that remain unresolved
-
-- **BRACS7 20× text=yes:** the exact five-fold metrics are present, but the metrics directory contains no checkpoint binaries. Its recorded checkpoint destination, `D:\bracs7\BBBout\ABMIL_TEXT_newspilt\ABMIL_TEXT_newspilt_s2021`, was absent during the local search. A separate 20× rerun has weights but does not reproduce the manuscript values.
-- **BRACS7 5×+10× fusion:** the manuscript row is not reproduced by one local run. The standard run supplies the AUC and the three standard deviations; the prompt-optimized run supplies the BACC and F1m means. Both component runs and their weights are recorded separately.
-- **BRCA4 Shared text:** a same-name run and weights are present, but none of its five available metric modes reproduces the manuscript row.
-
-These rows are marked as unresolved or component evidence in `experiment_manifest.csv`; no near match is presented as the corresponding experiment.
-
-## Public repository scope
-
-The repository is public. Uploaded files contain run configurations, aggregate metrics, local file paths, and checkpoint hashes. No model weights, feature embeddings, images, split CSVs, or per-slide predictions are uploaded.
+This repository is public. The upload includes aggregate metrics, run configurations, provenance paths, and checkpoint hashes. It does not include model weights, feature embeddings, images, arrays, split CSVs, or per-slide predictions. [`UPLOAD_SCOPE.json`](UPLOAD_SCOPE.json) lists the inclusion and exclusion rules; [`UPLOAD_SHA256SUMS.csv`](UPLOAD_SHA256SUMS.csv) provides checksums for uploaded files.
